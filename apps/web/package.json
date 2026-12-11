@@ -80,7 +80,7 @@
   "overrides": {
     "ng-apexcharts": "1.8.0",
     "uuid": "^11.1.1",
-    "minimatch": "^11.0.3",
+    "minimatch": "^11.0.10",
     "glob": "^14.0.2"
   },
   "license": "Apache-2.0",
